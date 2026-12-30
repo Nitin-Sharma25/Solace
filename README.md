@@ -4,9 +4,9 @@
 
 A Flutter weather dashboard for Android, iOS and the web. Solace pairs a city’s local forecast with a layered mountain landscape that changes with daylight and weather. The scene is drawn in Dart, so the app needs no remote artwork or image keys.
 
-![Solace dashboard showing sample London data on desktop](docs/desktop.png)
+![Solace dashboard showing a sample forecast for Ahmedabad, India](docs/desktop.png)
 
-[View the mobile layout](docs/mobile.png) · These previews use sample data and predate the Solace toolbar logo.
+[View the mobile layout](docs/mobile.png) · Both previews show sample weather data for Ahmedabad, Gujarat, India.
 
 ## Features
 
@@ -34,7 +34,7 @@ For mobile, use `flutter run -d <device-id>` with a connected device or emulator
 
 [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api) provides city matches from GeoNames. The [Forecast API](https://open-meteo.com/en/docs) supplies current, hourly and daily observations and predictions in a single request per location. The public endpoints need no API key for this noncommercial project. Weather data by [Open-Meteo](https://open-meteo.com/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Solace converts units, rounds readings and translates WMO codes.
 
-London is the first-run city. The app asks for foreground location only when you tap the location arrow. Device coordinates go to Open-Meteo for that forecast and are excluded from local bookmarks and the disk cache. Browser location requires HTTPS or localhost. You can search without granting permission.
+The app starts with a default city and asks for foreground location only when you tap the location arrow. Device coordinates go to Open-Meteo for that forecast and are excluded from local bookmarks and the disk cache. Browser location requires HTTPS or localhost. You can search without granting permission.
 
 Shared preferences store bookmarks, temperature units and one successful non-GPS forecast. On startup, the app displays the cached report while requesting an update. Searching and fetching fresh data require a connection. Browser storage can be cleared by the browser or user.
 
